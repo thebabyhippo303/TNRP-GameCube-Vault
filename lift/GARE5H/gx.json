@@ -1,0 +1,18 @@
+{
+ "GXBegin": "8028A9A8",
+ "GXBegin_sth": "8028AA64",
+ "GXBegin_count_reg": 31,
+ "gxdata": [
+  13,
+  -29888
+ ],
+ "natives": "skipped (no reference; not used by the Nimbus Lifter)",
+ "layout_checked": [
+  "VCD@80288C20: CP 0x50 <- __GXData+20, CP 0x60 <- __GXData+24",
+  "VAT@802896D0: CP 0x70+i <- __GXData+28+4i, CP 0x80+i <- __GXData+60+4i, CP 0x90+i <- __GXData+92+4i"
+ ],
+ "gx_lib": [
+  "802862C8",
+  "8029199C"
+ ]
+}

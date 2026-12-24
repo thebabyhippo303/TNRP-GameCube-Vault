@@ -1,0 +1,23 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "TNRP GameCube Vault",
+  "system": "GameCube",
+  "type": "recomp",
+  "original": {
+    "region": "USA",
+    "serial": "GZEE70, GD7E70, GZ3E70, GARE5H, G8WE01, GBTE70, GVOE69, GVHE4F, GKJE78, GDQE7L, GNEE78, GH6EAF, GRUE78, GJCE8P, GTFEA4, G3QEA4"
+  },
+  "project": "TNRP GameCube Vault Recomp",
+  "status": "in-progress",
+  "targets": [
+    "Linux",
+    "Windows",
+    "Android"
+  ],
+  "toolchain": [
+    "Nimbus Lifter",
+    "Kami-No-Shinden",
+    "Eye of Providence"
+  ],
+  "approach": "Ahead-of-time static recompilation of the game's PowerPC code to C, with a native host and a Vulkan renderer"
+}
