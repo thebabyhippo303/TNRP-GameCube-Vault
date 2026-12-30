@@ -24,7 +24,7 @@ Every game's PowerPC code is translated ahead of time to C (**[Nimbus Lifter](ht
 
 > **No game code, ROMs, or assets are in this repository or in any release.** You must supply your own legally dumped USA GameCube disc image for each game you want to play. The launcher checks each game's disc ID and `main.dol` SHA-256 before launching (see [`PROVENANCE.md`](PROVENANCE.md)).
 
-[Overview](#overview) · [All 19 Included Games](#all-19-included-games) · [What's in v0.2.0](#whats-in-v020) · [Controls & Hotkeys](#controls--hotkeys) · [Building from Source](#building-from-source) · [License & Provenance](#license--provenance)
+[Overview](#overview) · [All 19 Included Games](#all-19-included-games) · [Real-Time AI (A.P.I.S)](#real-time-ai-apis) · [What's in v0.2.0](#whats-in-v020) · [Controls & Hotkeys](#controls--hotkeys) · [Building from Source](#building-from-source) · [License & Provenance](#license--provenance)
 
 ---
 
@@ -59,8 +59,8 @@ Prefer a lightweight single-game download instead of the full 19-game Vault? Eve
 | 7 | **BIONICLE** | `GVOE69` | 309 | [Bionicle-GC-Recomp](https://github.com/thebabyhippo303/Bionicle-GC-Recomp) |
 | 8 | **BIONICLE Heroes** | `GVHE4F` | 132 | [Bionicle-heros-recomp](https://github.com/thebabyhippo303/Bionicle-heros-recomp) |
 | 9 | **Disney-Pixar Cars** | `GKJE78` | 68 | [Cars-Recomp-GC-Bringup](https://github.com/thebabyhippo303/Cars-Recomp-GC-Bringup) |
-| 10 | **Darkened Skye** | `GDQE7L` | 64 | [Darkened-Sky-Recomp-Bring-Up](https://github.com/thebabyhippo303/Darkened-Sky-Recomp-Bring-Up) |
-| 11 | **Finding Nemo** | `GNEE78` | 58 | [Finding-Nemo-Recomp-Bringup](https://github.com/thebabyhippo303/Finding-Nemo-Recomp-Bringup) |
+| 10 | **Darkened Skye** | `GDQE7L` | 64 | [Darkened-Sky-Recomp](https://github.com/thebabyhippo303/Darkened-Sky-Recomp) |
+| 11 | **Finding Nemo** | `GNEE78` | 58 | [Finding-Nemo-Recomp](https://github.com/thebabyhippo303/Finding-Nemo-Recomp) |
 | 12 | **Godzilla: Destroy All Monsters Melee** | `GZDE70` | 2,627 | [Godzilla-KOAM-GC-Recomp](https://github.com/thebabyhippo303/Godzilla-KOAM-GC-Recomp) |
 | 13 | **Harvest Moon: A Wonderful Life** | `GYWEE9` | 114 | [Harvest-Moon-AWL-GC-RECOMP](https://github.com/thebabyhippo303/Harvest-Moon-AWL-GC-RECOMP) |
 | 14 | **Hello Kitty Roller Rescue** | `GH6EAF` | 45 | [Hello-Kitty-Roller-Rescue-GC-Recomp](https://github.com/thebabyhippo303/Hello-Kitty-Roller-Rescue-GC-Recomp) |
@@ -69,6 +69,20 @@ Prefer a lightweight single-game download instead of the full 19-game Vault? Eve
 | 17 | **Teenage Mutant Ninja Turtles (2003)** | `GTFEA4` | 55 | [TMNT-GC-RECOMP](https://github.com/thebabyhippo303/TMNT-GC-RECOMP) |
 | 18 | **TMNT 2: Battle Nexus** | `GNIEA4` | 89 | [TMNT2-GC-RECOMP](https://github.com/thebabyhippo303/TMNT2-GC-RECOMP) |
 | 19 | **TMNT 3: Mutant Nightmare** | `G3QEA4` | 59 | [TMNT3-GC-RECOMP](https://github.com/thebabyhippo303/TMNT3-GC-RECOMP) |
+
+---
+
+## Real-Time AI (A.P.I.S)
+
+Eye of Providence `v0.1.24` integrates **[A.P.I.S — Asynchronous Pyramid Inference Shaders](https://github.com/thebabyhippo303/A.P.I.S-Asynchronous-Pyramid-Inference-Shaders)** for zero-stall real-time 4× texture upscaling directly on the GPU — no external files or offline dumps required:
+
+- **Two embedded live models:**
+  - **APIS Scout V2.1 (4×):** lightweight real-time upscaler (~380K folded FP16 parameters) tailored for handhelds, iGPUs, and everyday GPUs.
+  - **APIS Worker V2 (4×):** higher-quality real-time upscaler (~4.09M folded FP16 parameters) tailored for discrete GPUs.
+- **Asynchronous off-thread execution:** runs on a dedicated worker thread and secondary GPU compute device so the main rendering thread holds target frame rate without stalls.
+- **Live cycling & HD-pack safety:** press **`F9`** (or open **`F1` → AI**) to cycle **Off → Scout V2.1 → Worker V2 → Off**. When an HD texture pack is loaded, live AI locks off automatically (`Off (HD pack loaded)`) so hand-picked or pre-forged packs are never overwritten.
+- **Alpha & format accuracy:** preserves specular/matte alpha masks, dual-IA8 alpha pairing, Wrap/Mirror tiled borders, and skips streaming FMV frames cleanly.
+- **Offline HD packs:** see the [A.P.I.S repository](https://github.com/thebabyhippo303/A.P.I.S-Asynchronous-Pyramid-Inference-Shaders) for architecture details, visual comparisons, the technical write-up, and Pack Forge releases (`Queen V2` / `Worker V2` HD packs).
 
 ---
 
