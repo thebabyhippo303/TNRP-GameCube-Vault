@@ -1,7 +1,7 @@
 {
   "title": "TNRP GameCube Vault",
   "slug": "tnrp-gamecube-vault",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "android_package": "org.nimbusrecomp.tnrpgamecubevault",
   "games": [
     {
@@ -203,6 +203,44 @@
       }
     },
     {
+      "id": "GZDE70",
+      "title": "Godzilla: Destroy All Monsters Melee",
+      "console": "gc",
+      "main_dol_sha256": "3ff793ebc2c082bfa27ffd6e0d70903708f747a9a5392a887acd9ba7e6dd886d",
+      "target_fps": 0,
+      "idle": "",
+      "lift": {
+        "folder": "lift/GZDE70",
+        "options": [
+          "--pipeline",
+          "chain",
+          "--opt",
+          "O2"
+        ],
+        "disc_files": []
+      }
+    },
+    {
+      "id": "GYWEE9",
+      "title": "Harvest Moon: A Wonderful Life",
+      "console": "gc",
+      "main_dol_sha256": "4f2fea4d578bd4001b4f6646bde55c6fb41956a422cfd72dd556a8c8bcc9b919",
+      "target_fps": 0,
+      "idle": "0x801B6FC8:-21320",
+      "lift": {
+        "folder": "lift/GYWEE9",
+        "options": [
+          "--pipeline",
+          "chain",
+          "--opt",
+          "O2"
+        ],
+        "disc_files": [
+          "wlp2.rel"
+        ]
+      }
+    },
+    {
       "id": "GH6EAF",
       "title": "Hello Kitty Roller Rescue",
       "console": "gc",
@@ -275,6 +313,24 @@
       }
     },
     {
+      "id": "GNIEA4",
+      "title": "TMNT 2: Battle Nexus",
+      "console": "gc",
+      "main_dol_sha256": "4c5402560add016ddbf1d0aa73ffd69ca995c5dbac8546a7c8dfc4640722b859",
+      "target_fps": 0,
+      "idle": "",
+      "lift": {
+        "folder": "lift/GNIEA4",
+        "options": [
+          "--pipeline",
+          "chain",
+          "--opt",
+          "O2 + ThinLTO"
+        ],
+        "disc_files": []
+      }
+    },
+    {
       "id": "G3QEA4",
       "title": "TMNT 3: Mutant Nightmare",
       "console": "gc",
@@ -287,7 +343,7 @@
           "--pipeline",
           "chain",
           "--opt",
-          "O2"
+          "O2 + ThinLTO"
         ],
         "disc_files": []
       }

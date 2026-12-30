@@ -22,9 +22,9 @@ For the Android app, also get JDK 17 or newer, the Android NDK r29, and the Andr
 ## Build
 
 ```sh
-python3 build.py package --disc GZEE70.iso --disc GD7E70.iso --disc GZ3E70.iso --disc GARE5H.iso --disc G8WE01.iso --disc GBTE70.iso --disc GVOE69.iso --disc GVHE4F.iso --disc GKJE78.iso --disc GDQE7L.iso --disc GNEE78.iso --disc GH6EAF.iso --disc GRUE78.iso --disc GJCE8P.iso --disc GTFEA4.iso --disc G3QEA4.iso
-python3 build.py package --disc GZEE70.iso --disc GD7E70.iso --disc GZ3E70.iso --disc GARE5H.iso --disc G8WE01.iso --disc GBTE70.iso --disc GVOE69.iso --disc GVHE4F.iso --disc GKJE78.iso --disc GDQE7L.iso --disc GNEE78.iso --disc GH6EAF.iso --disc GRUE78.iso --disc GJCE8P.iso --disc GTFEA4.iso --disc G3QEA4.iso --platform windows
-python3 build.py package --disc GZEE70.iso --disc GD7E70.iso --disc GZ3E70.iso --disc GARE5H.iso --disc G8WE01.iso --disc GBTE70.iso --disc GVOE69.iso --disc GVHE4F.iso --disc GKJE78.iso --disc GDQE7L.iso --disc GNEE78.iso --disc GH6EAF.iso --disc GRUE78.iso --disc GJCE8P.iso --disc GTFEA4.iso --disc G3QEA4.iso --platform android
+python3 build.py package --disc GZEE70.iso --disc GD7E70.iso --disc GZ3E70.iso --disc GARE5H.iso --disc G8WE01.iso --disc GBTE70.iso --disc GVOE69.iso --disc GVHE4F.iso --disc GKJE78.iso --disc GDQE7L.iso --disc GNEE78.iso --disc GZDE70.iso --disc GYWEE9.iso --disc GH6EAF.iso --disc GRUE78.iso --disc GJCE8P.iso --disc GTFEA4.iso --disc GNIEA4.iso --disc G3QEA4.iso
+python3 build.py package --disc GZEE70.iso --disc GD7E70.iso --disc GZ3E70.iso --disc GARE5H.iso --disc G8WE01.iso --disc GBTE70.iso --disc GVOE69.iso --disc GVHE4F.iso --disc GKJE78.iso --disc GDQE7L.iso --disc GNEE78.iso --disc GZDE70.iso --disc GYWEE9.iso --disc GH6EAF.iso --disc GRUE78.iso --disc GJCE8P.iso --disc GTFEA4.iso --disc GNIEA4.iso --disc G3QEA4.iso --platform windows
+python3 build.py package --disc GZEE70.iso --disc GD7E70.iso --disc GZ3E70.iso --disc GARE5H.iso --disc G8WE01.iso --disc GBTE70.iso --disc GVOE69.iso --disc GVHE4F.iso --disc GKJE78.iso --disc GDQE7L.iso --disc GNEE78.iso --disc GZDE70.iso --disc GYWEE9.iso --disc GH6EAF.iso --disc GRUE78.iso --disc GJCE8P.iso --disc GTFEA4.iso --disc GNIEA4.iso --disc G3QEA4.iso --platform android
 ```
 
 The finished program goes to `dist/`. The first build translates every game, which takes several minutes.

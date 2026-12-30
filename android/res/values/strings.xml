@@ -2,7 +2,7 @@
 <resources>
   <string name="app_name" translatable="false">TNRP GameCube Vault</string>
   <string name="shader_seed_digest" translatable="false" />
-  <string name="eop_version" translatable="false">v0.1.21</string>
+  <string name="eop_version" translatable="false">v0.1.24</string>
   <string name="kami_version" translatable="false">main @ 5edcd97</string>
   <string-array name="game_ids" translatable="false">
     <item>GZEE70</item>
@@ -16,10 +16,13 @@
     <item>GKJE78</item>
     <item>GDQE7L</item>
     <item>GNEE78</item>
+    <item>GZDE70</item>
+    <item>GYWEE9</item>
     <item>GH6EAF</item>
     <item>GRUE78</item>
     <item>GJCE8P</item>
     <item>GTFEA4</item>
+    <item>GNIEA4</item>
     <item>G3QEA4</item>
   </string-array>
   <string-array name="game_titles" translatable="false">
@@ -34,10 +37,13 @@
     <item>Disney-Pixar Cars</item>
     <item>Darkened Skye</item>
     <item>Finding Nemo</item>
+    <item>Godzilla: Destroy All Monsters Melee</item>
+    <item>Harvest Moon: A Wonderful Life</item>
     <item>Hello Kitty Roller Rescue</item>
     <item>Power Rangers: Dino Thunder</item>
     <item>Samurai Jack</item>
     <item>TMNT (2003)</item>
+    <item>TMNT 2: Battle Nexus</item>
     <item>TMNT 3: Mutant Nightmare</item>
   </string-array>
   <string-array name="game_dols" translatable="false">
@@ -52,10 +58,13 @@
     <item>dc9180d89051973dc1bf4560e8c8d1b4d6b468d95b957cfbf765333e39021dea</item>
     <item>c310505f63cd4f145b42da5f1b2505c6cdba2e460809b7b62f3a190bbbbdc15e</item>
     <item>5042824c6036ce6b5c7f9f1d536e20c6e8e53a7af57887bfcf87f1bc0a5d2be9</item>
+    <item>3ff793ebc2c082bfa27ffd6e0d70903708f747a9a5392a887acd9ba7e6dd886d</item>
+    <item>4f2fea4d578bd4001b4f6646bde55c6fb41956a422cfd72dd556a8c8bcc9b919</item>
     <item>ff15a273cecdd8d008f34df46d99282d0861e67143cadf5b5666b7fb63968b5a</item>
     <item>06f94eea5f8341049ac4d3b3aeb8f74206653458f42c3974b6415ba44d543fe9</item>
     <item>744bbf81c8e07f54acfb04bf26d01b1ff2a6ad64083712c5e29de94df2155242</item>
     <item>4ee8c5edd8b542e2f5b58730f90f1eb5d9dd07ada43a7201db1db80d59850207</item>
+    <item>4c5402560add016ddbf1d0aa73ffd69ca995c5dbac8546a7c8dfc4640722b859</item>
     <item>9c78cee8e5a13636738e79abf660579620092901ac26392e00fb4e42ae60360f</item>
   </string-array>
   <string-array name="game_rels" translatable="false">
@@ -69,6 +78,9 @@
     <item />
     <item />
     <item />
+    <item />
+    <item />
+    <item>2:0x8035cfa0:0x803c6c40:rel2_ 2:0x8097ce40:0x809e6ae0:rel2b_ 3:0x8097ce40:0x809b74a0:rel3b_</item>
     <item />
     <item />
     <item />
@@ -87,6 +99,9 @@
     <item />
     <item />
     <item />
+    <item />
+    <item />
+    <item>0x801B6FC8:-21320</item>
     <item />
     <item />
     <item />
@@ -111,8 +126,14 @@
     <item />
     <item />
     <item />
+    <item />
+    <item />
+    <item />
   </string-array>
   <integer-array name="game_fps" translatable="false">
+    <item>0</item>
+    <item>0</item>
+    <item>0</item>
     <item>0</item>
     <item>0</item>
     <item>0</item>
