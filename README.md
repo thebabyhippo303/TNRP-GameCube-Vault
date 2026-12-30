@@ -88,7 +88,7 @@ Eye of Providence `v0.1.24` integrates **[A.P.I.S — Asynchronous Pyramid Infer
 
 ## What's in `v0.2.0`
 
-- **Expanded from 16 to 19 GameCube ports:** adds *Godzilla: Destroy All Monsters Melee* (`GZDE70`), *Harvest Moon: A Wonderful Life* (`GYWEE9`), and *TMNT 2: Battle Nexus* (`GNIEA4`), and updates *TMNT 3: Mutant Nightmare* (`G3QEA4`) to its latest PGO/BOLT core build.
+- **Expanded from 16 to 19 GameCube ports:** adds *Godzilla: Destroy All Monsters Melee* (`GZDE70`), *Harvest Moon: A Wonderful Life* (`GYWEE9`), and *TMNT 2: Battle Nexus* (`GNIEA4`), and updates *TMNT 3: Mutant Nightmare* (`G3QEA4`) to its latest translation & runtime update.
 - **Eye of Providence `v0.1.24` renderer update:** asynchronous off-thread live AI upscaling across GameCube, PSP, and PS2 with embedded `Scout V2.1` and `Worker V2` weights, specular/matte alpha preservation, dual-IA8 true alpha pairing, streaming FMV skip handling, static `libdav1d.a` on Windows, and locked HD-pack override safety.
 - **Android in-place upgrade:** bumps `versionCode` from `100` (`0.1.0`) to `200` (`0.2.0`) under `org.nimbusrecomp.tnrpgamecubevault`.
 - **Pre-built Aurora shader warmup for all 19 games:** every title includes its verified `initial_pipeline_cache.db` shader table precompiled at startup, with seamless on-demand compilation for any unseen shaders.
