@@ -2,26 +2,7 @@
 
 <img src="launcher/icon.png" alt="TNRP GameCube Vault emblem" width="128">
 
-ARE YOU READY TO RUMBLE??? Rumble coming soon. Gee ya'll sure do complain a bunch about free work from a solo dev with an opensourced stack! 
-
-It's coming soon as are multiple things. Submit a formal issue or message directly. 
-
-Go build your own, we build tools and the best tools are built by *Doing*
-
-"Competing ports" None of our ports are meant as competition. 
-ESPECIALLY ON SOMEONE ELSES IP
-
-If anything if I see a closed source port I recompile it and open source it.
-
-"The main TNRP launcher is closed D:<" Brother it is 3 million lines of code with hardcoded secrets and IPs to untangle.
-
-Textbooks have been released, the stack is open, if you wanna test our research please do! We even ported the same three games twice under open source.
-
-Community: I've never been actively involved in any Recomp, Decomp, or handheld community outside Nov. 1st 
-
-What's the side goal here? Properly document the process, as of now it exists as code dumps and thin README's. 
-
-Also, if you can recompile a game in a matter of days it takes power away from people who paywall, cover it in adds, and try to monopolize something meant for everyone. 
+ARE YOU READY TO RUMBLE??? Rumble coming soon.
 
 # TNRP GameCube Vault
 
