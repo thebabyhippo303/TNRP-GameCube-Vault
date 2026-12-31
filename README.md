@@ -9,11 +9,11 @@ ARE YOU READY TO RUMBLE??? Rumble coming soon.
 **19 native GameCube static recompilations in one standalone multi-game launcher for Linux x86-64, Windows x64, and Android arm64**
 
 [![License: GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-blue.svg)](LICENSE)
-[![Version: v0.2.0](https://img.shields.io/badge/Version-v0.2.0%20(Linux%20%2B%20Windows%20%2B%20Android)-brightgreen)](#overview)
+[![Version: v0.2.1](https://img.shields.io/badge/Version-v0.2.1%20(Linux%20%2B%20Windows%20%2B%20Android)-brightgreen)](#overview)
 [![Platform](https://img.shields.io/badge/platform-Linux%20x86--64%20%7C%20Windows%20x64%20%7C%20Android%20arm64-2f81f7.svg)](#overview)
-[![Host: Kami-No-Shinden](https://img.shields.io/badge/host-Kami--No--Shinden%205edcd97-8957e5.svg)](https://github.com/thebabyhippo303/Kami-No-Shinden)
+[![Host: Kami-No-Shinden](https://img.shields.io/badge/host-Kami--No--Shinden%206d4b543-8957e5.svg)](https://github.com/thebabyhippo303/Kami-No-Shinden)
 [![Lifter: Nimbus Lifter](https://img.shields.io/badge/lifter-Nimbus%20Lifter%2066c75eb-d29922.svg)](https://github.com/thebabyhippo303/Nimbus-Lifter)
-[![Renderer: Eye of Providence](https://img.shields.io/badge/renderer-Eye%20of%20Providence%20v0.1.24-0e8a16.svg)](https://github.com/thebabyhippo303/eye-of-providence)
+[![Renderer: Eye of Providence](https://img.shields.io/badge/renderer-Eye%20of%20Providence%20v0.1.26-0e8a16.svg)](https://github.com/thebabyhippo303/eye-of-providence)
 [![Visit nimbusrecomp.org](https://img.shields.io/badge/web-nimbusrecomp.org-ff69b4.svg)](https://nimbusrecomp.org)
 
 </div>
@@ -26,7 +26,7 @@ Every game's PowerPC code is translated ahead of time to C (**[Nimbus Lifter](ht
 
 > **No game code, ROMs, or assets are in this repository or in any release.** You must supply your own legally dumped USA GameCube disc image for each game you want to play. The launcher checks each game's disc ID and `main.dol` SHA-256 before launching (see [`PROVENANCE.md`](PROVENANCE.md)).
 
-[Overview](#overview) · [All 19 Included Games](#all-19-included-games) · [Real-Time AI (A.P.I.S)](#real-time-ai-apis) · [What's in v0.2.0](#whats-in-v020) · [Controls & Hotkeys](#controls--hotkeys) · [Building from Source](#building-from-source) · [License & Provenance](#license--provenance)
+[Overview](#overview) · [All 19 Included Games](#all-19-included-games) · [Real-Time AI (A.P.I.S)](#real-time-ai-apis) · [What's in v0.2.1](#whats-in-v021) · [Controls & Hotkeys](#controls--hotkeys) · [Building from Source](#building-from-source) · [License & Provenance](#license--provenance)
 
 ---
 
@@ -34,13 +34,13 @@ Every game's PowerPC code is translated ahead of time to C (**[Nimbus Lifter](ht
 
 Pick any of the 19 games from the built-in carousel, point the launcher to your legally dumped USA disc image, and press **Play** — no coding or build toolchain required for prebuilt packages.
 
-| Platform | File (`v0.2.0`) | Size | How to run |
+| Platform | File (`v0.2.1`) | Size | How to run |
 | :--- | :--- | ---: | :--- |
 | **Linux x86-64** | `tnrp-gamecube-vault-linux-x86_64.run` | 1.47 GiB (1,506.8 MiB) | `chmod +x tnrp-gamecube-vault-linux-x86_64.run && ./tnrp-gamecube-vault-linux-x86_64.run` |
-| **Windows x64** | `tnrp-gamecube-vault-windows-x86_64.exe` | 642.2 MiB | Double-click to launch |
+| **Windows x64** | `tnrp-gamecube-vault-windows-x86_64.exe` | 642.3 MiB | Double-click to launch |
 | **Android arm64** | `tnrp-gamecube-vault-android-arm64.apk` | 1.47 GiB (1,507.3 MiB) | Install APK (`org.nimbusrecomp.tnrpgamecubevault`), pick a game & disc, and tap **Play** |
 
-Checksums for `v0.2.0` are recorded in [`PROVENANCE.md`](PROVENANCE.md).
+Checksums for `v0.2.1` are recorded in [`PROVENANCE.md`](PROVENANCE.md).
 
 **Supported disc formats:** `.iso`, `.gcm`, `.nkit.iso`, `.rvz`, `.wia`, `.ciso`, `.gcz`, `.zip`, `.7z`, and `.rar` (including multi-part `.rar` archives on desktop).
 
@@ -76,7 +76,7 @@ Prefer a lightweight single-game download instead of the full 19-game Vault? Eve
 
 ## Real-Time AI (A.P.I.S)
 
-Eye of Providence `v0.1.24` integrates **[A.P.I.S — Asynchronous Pyramid Inference Shaders](https://github.com/thebabyhippo303/A.P.I.S-Asynchronous-Pyramid-Inference-Shaders)** for zero-stall real-time 4× texture upscaling directly on the GPU — no external files or offline dumps required:
+Eye of Providence `v0.1.26` integrates **[A.P.I.S — Asynchronous Pyramid Inference Shaders](https://github.com/thebabyhippo303/A.P.I.S-Asynchronous-Pyramid-Inference-Shaders)** for zero-stall real-time 4× texture upscaling directly on the GPU — no external files or offline dumps required:
 
 - **Two embedded live models:**
   - **APIS Scout V2.1 (4×):** lightweight real-time upscaler (~380K folded FP16 parameters) tailored for handhelds, iGPUs, and everyday GPUs.
@@ -88,21 +88,22 @@ Eye of Providence `v0.1.24` integrates **[A.P.I.S — Asynchronous Pyramid Infer
 
 ---
 
-## What's in `v0.2.0`
+## What's in `v0.2.1`
 
 - **Expanded from 16 to 19 GameCube ports:** adds *Godzilla: Destroy All Monsters Melee* (`GZDE70`), *Harvest Moon: A Wonderful Life* (`GYWEE9`), and *TMNT 2: Battle Nexus* (`GNIEA4`), and updates *TMNT 3: Mutant Nightmare* (`G3QEA4`) to its latest translation & runtime update.
-- **Eye of Providence `v0.1.24` renderer update:** asynchronous off-thread live AI upscaling across GameCube, PSP, and PS2 with embedded `Scout V2.1` and `Worker V2` weights, specular/matte alpha preservation, dual-IA8 true alpha pairing, streaming FMV skip handling, static `libdav1d.a` on Windows, and locked HD-pack override safety.
-- **Android in-place upgrade:** bumps `versionCode` from `100` (`0.1.0`) to `200` (`0.2.0`) under `org.nimbusrecomp.tnrpgamecubevault`.
+- **Rumble:** game vibration on controllers and Android handhelds at 33% strength by default; `F1` → Controls → Rumble switches it off or changes the strength.
+- **Eye of Providence `v0.1.26` renderer update:** asynchronous off-thread live AI upscaling across GameCube, PSP, and PS2 with embedded `Scout V2.1` and `Worker V2` weights, specular/matte alpha preservation, dual-IA8 true alpha pairing, streaming FMV skip handling, static `libdav1d.a` on Windows, and locked HD-pack override safety.
+- **Android in-place upgrade:** bumps `versionCode` from `200` (`0.2.0`) to `201` (`0.2.1`) under `org.nimbusrecomp.tnrpgamecubevault`.
 - **Pre-built Aurora shader warmup for all 19 games:** every title includes its verified `initial_pipeline_cache.db` shader table precompiled at startup, with seamless on-demand compilation for any unseen shaders.
-- **Saves, save states & HD texture packs:** per-game memory card saves (with realistic EXI transfer timing in `Kami-No-Shinden 5edcd97`), full-state save/load (`F5` / `F7` and `F1` menu), and per-game HD texture pack loading.
+- **Saves, save states & HD texture packs:** per-game memory card saves (with realistic EXI transfer timing in `Kami-No-Shinden 6d4b543`), full-state save/load (`F5` / `F7` and `F1` menu), and per-game HD texture pack loading.
 - **Broad hardware support:** Linux packages include baseline fallback builds for older pre-AVX2 x86-64 CPUs (pre-2013) alongside modern AVX2 builds.
 
-### Release Stack (`v0.2.0`)
+### Release Stack (`v0.2.1`)
 
 | Component | Source | Revision |
 | :--- | :--- | :--- |
-| Host | [Kami-No-Shinden](https://github.com/thebabyhippo303/Kami-No-Shinden) | `main @ 5edcd97` |
-| Renderer | [Eye of Providence](https://github.com/thebabyhippo303/eye-of-providence) | `v0.1.24` |
+| Host | [Kami-No-Shinden](https://github.com/thebabyhippo303/Kami-No-Shinden) | `main @ 6d4b543` |
+| Renderer | [Eye of Providence](https://github.com/thebabyhippo303/eye-of-providence) | `v0.1.26` |
 | Translator | [Nimbus Lifter](https://github.com/thebabyhippo303/Nimbus-Lifter) | `main @ 66c75eb` |
 
 ---
@@ -133,7 +134,7 @@ See [`docs/BUILDING.md`](docs/BUILDING.md) for full instructions to build the Va
 | `launcher/` | Desktop launcher source for Linux and Windows |
 | `android/` | Android application source (`org.nimbusrecomp.tnrpgamecubevault`) |
 | `packaging/`, `tools/` | Single-file packaging scripts |
-| `versions.json` | Exact upstream revisions used for `v0.2.0` |
+| `versions.json` | Exact upstream revisions used for `v0.2.1` |
 
 ---
 

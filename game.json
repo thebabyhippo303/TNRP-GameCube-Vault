@@ -1,7 +1,7 @@
 {
   "title": "TNRP GameCube Vault",
   "slug": "tnrp-gamecube-vault",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "android_package": "org.nimbusrecomp.tnrpgamecubevault",
   "games": [
     {
