@@ -9,6 +9,7 @@ It's coming soon as are multiple things. Submit a formal issue or message direct
 Go build your own, we build tools and the best tools are built by *Doing*
 
 "Competing ports" None of our ports are meant as competition. 
+ESPECIALLY ON SOMEONE ELSES IP
 
 If anything if I see a closed source port I recompile it and open source it.
 
@@ -18,6 +19,9 @@ Textbooks have been released, the stack is open, if you wanna test our research 
 
 Community: I've never been actively involved in any Recomp, Decomp, or handheld community outside Nov. 1st 
 
+What's the side goal here? Properly document the process, as of now it exists as code dumps and thin README's. 
+
+Also, if you can recompile a game in a matter of days it takes power away from people who paywall, cover it in adds, and try to monopolize something meant for everyone. 
 
 # TNRP GameCube Vault
 
