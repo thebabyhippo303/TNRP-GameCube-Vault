@@ -20,6 +20,8 @@ ARE YOU READY TO RUMBLE??? Rumble coming soon.
 
 ---
 
+> **Android Touch Controls:** On-screen touch controls are available in every game on Android, and always have been.
+
 **TNRP GameCube Vault** brings **19 standalone GameCube static-recompilation ports** from **[nimbusrecomp.org](https://nimbusrecomp.org)** together into a single self-contained launcher for **Linux x86-64 (`.run`)**, **Windows x64 (`.exe`)**, and **Android arm64 (`.apk`)**.
 
 Every game's PowerPC code is translated ahead of time to C (**[Nimbus Lifter](https://github.com/thebabyhippo303/Nimbus-Lifter)**) and runs natively on the clean GPL-3.0 **[Kami-No-Shinden](https://github.com/thebabyhippo303/Kami-No-Shinden)** host and **[Eye of Providence](https://github.com/thebabyhippo303/eye-of-providence)** Vulkan renderer — with **zero emulation, zero interpreter, and zero fallback path**. Every game in the Vault ships with its verified initial Aurora shader pipeline table (`initial_pipeline_cache.db`) precompiled at startup so shaders warm up before gameplay begins, while any unseen shaders still compile seamlessly on demand.
