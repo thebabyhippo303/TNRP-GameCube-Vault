@@ -8,6 +8,12 @@ It's coming soon as are multiple things. Submit a formal issue or message direct
 
 Go build your own, we build tools and the best tools are built by *Doing*
 
+"Competing ports" None of our ports are meant as competition. 
+
+If anything if I see a closed source port I recompile it and open source it.
+
+Community: I've never been actively involved in any Recomp or Decomp community outside Nov. 1st 
+
 # TNRP GameCube Vault
 
 **19 native GameCube static recompilations in one standalone multi-game launcher for Linux x86-64, Windows x64, and Android arm64**
