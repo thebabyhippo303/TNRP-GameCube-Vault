@@ -3,6 +3,7 @@
 <img src="launcher/icon.png" alt="TNRP GameCube Vault emblem" width="128">
 
 ARE YOU READY TO RUMBLE??? EVERY. GAME. RUMBLES
+With a controller,mobile phone vibration is next
 
 # TNRP GameCube Vault
 
