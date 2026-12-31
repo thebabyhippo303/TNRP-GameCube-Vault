@@ -6,6 +6,8 @@ ARE YOU READY TO RUMBLE??? Gee ya'll sure do complain a bunch about free work fr
 
 It's coming soon as are multiple things. Submit a formal issue or message directly. 
 
+Go build your own, we build tools and the best tools are built by *Doing*
+
 # TNRP GameCube Vault
 
 **19 native GameCube static recompilations in one standalone multi-game launcher for Linux x86-64, Windows x64, and Android arm64**
