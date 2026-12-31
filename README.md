@@ -12,7 +12,12 @@ Go build your own, we build tools and the best tools are built by *Doing*
 
 If anything if I see a closed source port I recompile it and open source it.
 
-Community: I've never been actively involved in any Recomp or Decomp community outside Nov. 1st 
+"The main TNRP launcher is closed D:<" Brother it is 3 million lines of code with hardcoded secrets and IPs to untangle.
+
+Textbooks have been released, the stack is open, if you wanna test our research please do! 
+
+Community: I've never been actively involved in any Recomp, Decomp, or handheld community outside Nov. 1st 
+
 
 # TNRP GameCube Vault
 
