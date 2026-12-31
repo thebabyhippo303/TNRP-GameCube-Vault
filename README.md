@@ -2,6 +2,9 @@
 
 <img src="launcher/icon.png" alt="TNRP GameCube Vault emblem" width="128">
 
+ARE YOU READY TO RUMBLE??? Gee ya'll sure do complain a bunch about free work from a solo dev with an opensourced stack! 
+It's coming soon as are multiple things. Submit a formal issue or message directly. 
+
 # TNRP GameCube Vault
 
 **19 native GameCube static recompilations in one standalone multi-game launcher for Linux x86-64, Windows x64, and Android arm64**
