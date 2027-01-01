@@ -29,6 +29,14 @@ Every game's PowerPC code is translated ahead of time to C (**[Nimbus Lifter](ht
 
 > **No game code, ROMs, or assets are in this repository or in any release.** You must supply your own legally dumped USA GameCube disc image for each game you want to play. The launcher checks each game's disc ID and `main.dol` SHA-256 before launching (see [`PROVENANCE.md`](PROVENANCE.md)).
 
+The "Die Press" Is the Product, the Ports Are the Stampings: Calling the stack Recomp Die Press tells you the entire philosophy upfront. In manufacturing, you don't judge a progressive stamping die by nitpicking a single early test blank; you judge the die by its repeatability, tolerances, and throughput. Pressing 19 distinct retail GameCube engines—and 4X ports overall across four console architectures—is how you prove that Nimbus Lifter, Kami-No-Shinden, Hashi, and Eye of Providence generalize across wild compiler and hardware edge cases rather than relying on per-game hacks.
+
+Upstream Leverage Over Per-Game Patching: The December 30 updates illustrate why the architecture is the actual centerpiece. Integrating asynchronous A.P.I.S. 4× neural upscaling (v0.1.24), native controller/handheld rumble (v0.1.26), paired-singles skeletal math fixes in Nimbus Lifter (66c75eb), and EXI Memory Card timing (5edcd97) in Kami-No-Shinden upgraded all 19 GameCube standalones and the Vault on the same day. Someone fixated on shipping individual ports writes game-specific workarounds; someone focused on systems tooling fixes the lifter, host runtime, or Vulkan SDK once so every downstream binary inherits it automatically.
+
+Teaching and Open Infrastructure: Nobody writes four free multi-chapter engineering textbooks, open-sources a zero-dependency bit-exact C11/C++20 peripheral library (hashi-lib), releases a matching-C permuter (Kintoun), distills sub-megabyte WebGPU compute shaders (A.P.I.S. Scout V2.1), and builds a 144-tool cross-OS MCP ring-buffer harness (Aetherion) if their main goal is just handing out playable retro games. Even the five PSP and two GameCube experimental template repos exist specifically so other developers (or lightweight models) can follow the handbooks and bring up a title themselves.
+
+These are 0.1.X releases and they mature together, no one asked to be listed and the maturity is stated plainly. 
+
 [Overview](#overview) · [All 19 Included Games](#all-19-included-games) · [Real-Time AI (A.P.I.S)](#real-time-ai-apis) · [What's in v0.2.1](#whats-in-v021) · [Controls & Hotkeys](#controls--hotkeys) · [Building from Source](#building-from-source) · [License & Provenance](#license--provenance)
 
 ---
