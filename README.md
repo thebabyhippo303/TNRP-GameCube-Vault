@@ -35,7 +35,7 @@ Upstream Leverage Over Per-Game Patching: The December 30 updates illustrate why
 
 Teaching and Open Infrastructure: Nobody writes four free multi-chapter engineering textbooks, open-sources a zero-dependency bit-exact C11/C++20 peripheral library (hashi-lib), releases a matching-C permuter (Kintoun), distills sub-megabyte WebGPU compute shaders (A.P.I.S. Scout V2.1), and builds a 144-tool cross-OS MCP ring-buffer harness (Aetherion) if their main goal is just handing out playable retro games. Even the five PSP and two GameCube experimental template repos exist specifically so other developers (or lightweight models) can follow the handbooks and bring up a title themselves.
 
-These are 0.1.X releases and they mature together, no one asked to be listed and the maturity is stated plainly. 
+These are 0.1.X releases and they mature together, and is stated plainly. 
 
 [Overview](#overview) · [All 19 Included Games](#all-19-included-games) · [Real-Time AI (A.P.I.S)](#real-time-ai-apis) · [What's in v0.2.1](#whats-in-v021) · [Controls & Hotkeys](#controls--hotkeys) · [Building from Source](#building-from-source) · [License & Provenance](#license--provenance)
 
